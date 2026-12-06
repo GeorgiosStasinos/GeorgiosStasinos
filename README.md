@@ -14,6 +14,7 @@ I am currently working on my thesis on autonomous racing, exploring how Model Pr
 | [Robotics & Optimal Control](https://github.com/GeorgiosStasinos/robotics-optimal-control) | Nonlinear dynamics, QP, LQR, MPC and trajectory optimization experiments. |
 | [Robotics — Kinematics & Motion Planning](https://github.com/GeorgiosStasinos/robotics-motion-planning) | Differential-drive modeling, RRT planning and a reconstructed Franka Panda task-space control simulation. |
 | [Adaptive Control Challenges](https://github.com/GeorgiosStasinos/adaptive-control-challenges) | Adaptive feedback linearization, backstepping and MIT-rule controller experiments. |
+| [Lost in Pieces — Image Reconstruction](https://github.com/GeorgiosStasinos/lost-in-pieces) | Classical computer vision, pretrained ResNet-18 features, greedy puzzle reconstruction and Streamlit. |
 | [VX300 Robot Simulation](https://github.com/GeorgiosStasinos/vx300-5dof-robot-simulation) | Simulation of a five-degree-of-freedom robotic manipulator. |
 
 ## Technical toolkit
