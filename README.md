@@ -1,6 +1,6 @@
 # Georgios Stasinos
 
-**Engineering student | Robotics, Control Systems & Software Development**
+**Electrical & Computer Engineering student | Robotics, Control Systems & Software Development**
 
 I am an engineering student approaching the completion of my degree, with hands-on project experience in autonomous systems, mathematical modeling, optimization and scientific programming. I enjoy turning engineering problems into software implementations and evaluating their performance through simulation and data analysis.
 
